@@ -4,3 +4,6 @@ welcome to local repo!
 bye bye
 github
 manasweitha-minnie user.name
+hi
+everyone
+welcom to my github
